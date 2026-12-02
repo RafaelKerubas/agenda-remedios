@@ -9,3 +9,4 @@ private/
 backups/
 *backup*.json
 .DS_Store
+*.log
